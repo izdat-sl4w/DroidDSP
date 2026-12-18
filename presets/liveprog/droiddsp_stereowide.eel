@@ -1,0 +1,10 @@
+// DroidDSP — elargisseur stereo mid/side (script original)
+// Largeur 2.0 : les cotes sont amplifies, le centre reste intact.
+@init
+width = 2;
+
+@sample
+mid = (spl0 + spl1) * 0.5;
+side = (spl1 - spl0) * 0.5 * width;
+spl0 = mid - side;
+spl1 = mid + side;

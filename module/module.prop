@@ -1,0 +1,7 @@
+id=droiddsp
+name=DroidDSP
+version=v0.1.0
+versionCode=1
+author=izdat-sl4w
+description=Moteur audio système (base JamesDSP) + preset Thor pour AYN Thor et handhelds Snapdragon 8 Gen 2 (kalama), Android 13+, arm64.
+updateJson=https://raw.githubusercontent.com/izdat-sl4w/DroidDSP/main/update.json

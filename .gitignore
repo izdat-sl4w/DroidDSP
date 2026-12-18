@@ -1,0 +1,22 @@
+# DroidDSP — artefacts de build et fichiers locaux
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/**/*.iml
+android/.idea/
+dist/
+*.pyc
+.DS_Store
+*.log
+*.tmp
+*.bak
+
+# Secrets / clés de signature
+*.keystore
+*.jks
+keystore.properties
+
+# Sorties de build locales (module, APK)
+build/
